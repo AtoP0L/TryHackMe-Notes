@@ -35,4 +35,4 @@
 * **Zdobyte flagi (PassSec):**
   * *The Break-In*: `THM{Ch3ckl1st_B34ts_H4ck3rs}`
   * *The Stalker's Notebook*: `THM{Y0ur_P0st5_4r3_Clu35}`
-  * *The Spare Key*: *(uzupełnij po zdobyciu)*
+  * *The Spare Key*: *THM{MFA_St0ps_Br34ch3s}*
